@@ -47,7 +47,7 @@
     "prettier": "^3.6.2",
     "sass": "^1.94.0",
     "sharp": "^0.34.5",
-    "svgo": "^4.0.0",
+    "svgo": "^4.0.1",
     "swagger-typescript-api": "^13.2.16",
     "tailwindcss": "^4.1.17",
     "tsx": "^4.20.6",
